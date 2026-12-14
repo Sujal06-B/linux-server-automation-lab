@@ -1,0 +1,117 @@
+==========================================
+SERVER AUDIT REPORT - 2026-12-11 04:53:53
+==========================================
+--- Host & Uptime ---
+ 04:53:53 up  1:01,  2 users,  load average: 0.02, 0.06, 0.02
+--- Memory Usage (MB) ---
+               total        used        free      shared  buff/cache   available
+Mem:            7788        1074        6556           8         318        6713
+Swap:           2048           0        2048
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  4.5G  952G   1% /
+total           3.0T  533G  2.4T  19% -
+--- Listening Ports (TCP/UDP) ---
+Netid State  Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                  
+udp   UNCONN 0      0          127.0.0.54:53         0.0.0.0:*    users:(("systemd-resolve",pid=82,fd=18))
+udp   UNCONN 0      0       127.0.0.53%lo:53         0.0.0.0:*    users:(("systemd-resolve",pid=82,fd=16))
+udp   UNCONN 0      0      10.255.255.254:53         0.0.0.0:*                                            
+udp   UNCONN 0      0           127.0.0.1:323        0.0.0.0:*    users:(("chronyd",pid=312,fd=4))        
+udp   UNCONN 0      0           127.0.0.1:323        0.0.0.0:*                                            
+udp   UNCONN 0      0               [::1]:323           [::]:*                                            
+udp   UNCONN 0      0               [::1]:323           [::]:*    users:(("chronyd",pid=312,fd=5))        
+tcp   LISTEN 0      4096    127.0.0.53%lo:53         0.0.0.0:*    users:(("systemd-resolve",pid=82,fd=17))
+tcp   LISTEN 0      1000   10.255.255.254:53         0.0.0.0:*                                            
+tcp   LISTEN 0      4096       127.0.0.54:53         0.0.0.0:*    users:(("systemd-resolve",pid=82,fd=19))
+tcp   LISTEN 0      4096        127.0.0.1:39633      0.0.0.0:*    users:(("containerd",pid=417,fd=14))    
+tcp   LISTEN 0      4096          0.0.0.0:5000       0.0.0.0:*    users:(("docker-proxy",pid=827,fd=7))   
+tcp   LISTEN 0      50                  *:8080             *:*    users:(("java",pid=163,fd=9))           
+tcp   LISTEN 0      4096             [::]:5000          [::]:*    users:(("docker-proxy",pid=833,fd=7))   
+--- Failed Systemd Units ---
+  UNIT                 LOAD   ACTIVE SUB    DESCRIPTION
+● server-audit.service loaded failed failed Linux Server Health Audit Service
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+1 loaded units listed.
+
+==========================================
+SERVER AUDIT REPORT - 2026-12-11 04:54:20
+==========================================
+--- Host & Uptime ---
+ 04:54:20 up  1:01,  2 users,  load average: 0.01, 0.05, 0.02
+--- Memory Usage (MB) ---
+               total        used        free      shared  buff/cache   available
+Mem:            7788        1073        6556           8         318        6714
+Swap:           2048           0        2048
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  4.5G  952G   1% /
+total           3.0T  533G  2.4T  19% -
+--- Listening Ports (TCP/UDP) ---
+Netid State  Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                  
+udp   UNCONN 0      0          127.0.0.54:53         0.0.0.0:*    users:(("systemd-resolve",pid=82,fd=18))
+udp   UNCONN 0      0       127.0.0.53%lo:53         0.0.0.0:*    users:(("systemd-resolve",pid=82,fd=16))
+udp   UNCONN 0      0      10.255.255.254:53         0.0.0.0:*                                            
+udp   UNCONN 0      0           127.0.0.1:323        0.0.0.0:*    users:(("chronyd",pid=312,fd=4))        
+udp   UNCONN 0      0           127.0.0.1:323        0.0.0.0:*                                            
+udp   UNCONN 0      0               [::1]:323           [::]:*                                            
+udp   UNCONN 0      0               [::1]:323           [::]:*    users:(("chronyd",pid=312,fd=5))        
+tcp   LISTEN 0      4096    127.0.0.53%lo:53         0.0.0.0:*    users:(("systemd-resolve",pid=82,fd=17))
+tcp   LISTEN 0      1000   10.255.255.254:53         0.0.0.0:*                                            
+tcp   LISTEN 0      4096       127.0.0.54:53         0.0.0.0:*    users:(("systemd-resolve",pid=82,fd=19))
+tcp   LISTEN 0      4096        127.0.0.1:39633      0.0.0.0:*    users:(("containerd",pid=417,fd=14))    
+tcp   LISTEN 0      4096          0.0.0.0:5000       0.0.0.0:*    users:(("docker-proxy",pid=827,fd=7))   
+tcp   LISTEN 0      50                  *:8080             *:*    users:(("java",pid=163,fd=9))           
+tcp   LISTEN 0      4096             [::]:5000          [::]:*    users:(("docker-proxy",pid=833,fd=7))   
+--- Failed Systemd Units ---
+  UNIT                 LOAD   ACTIVE SUB    DESCRIPTION
+● server-audit.service loaded failed failed Linux Server Health Audit Service
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+1 loaded units listed.
+
+==========================================
+SERVER AUDIT REPORT - 2026-12-11 04:55:08
+==========================================
+--- Host & Uptime ---
+ 04:55:08 up  1:02,  2 users,  load average: 0.00, 0.04, 0.01
+--- Memory Usage (MB) ---
+               total        used        free      shared  buff/cache   available
+Mem:            7788        1077        6527           8         344        6710
+Swap:           2048           0        2048
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  4.5G  952G   1% /
+total           3.0T  533G  2.4T  19% -
+--- Listening Ports (TCP/UDP) ---
+Netid State  Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                  
+udp   UNCONN 0      0          127.0.0.54:53         0.0.0.0:*    users:(("systemd-resolve",pid=82,fd=18))
+udp   UNCONN 0      0       127.0.0.53%lo:53         0.0.0.0:*    users:(("systemd-resolve",pid=82,fd=16))
+udp   UNCONN 0      0      10.255.255.254:53         0.0.0.0:*                                            
+udp   UNCONN 0      0           127.0.0.1:323        0.0.0.0:*    users:(("chronyd",pid=312,fd=4))        
+udp   UNCONN 0      0           127.0.0.1:323        0.0.0.0:*                                            
+udp   UNCONN 0      0               [::1]:323           [::]:*                                            
+udp   UNCONN 0      0               [::1]:323           [::]:*    users:(("chronyd",pid=312,fd=5))        
+tcp   LISTEN 0      4096    127.0.0.53%lo:53         0.0.0.0:*    users:(("systemd-resolve",pid=82,fd=17))
+tcp   LISTEN 0      1000   10.255.255.254:53         0.0.0.0:*                                            
+tcp   LISTEN 0      4096       127.0.0.54:53         0.0.0.0:*    users:(("systemd-resolve",pid=82,fd=19))
+tcp   LISTEN 0      4096        127.0.0.1:39633      0.0.0.0:*    users:(("containerd",pid=417,fd=14))    
+tcp   LISTEN 0      4096          0.0.0.0:5000       0.0.0.0:*    users:(("docker-proxy",pid=827,fd=7))   
+tcp   LISTEN 0      50                  *:8080             *:*    users:(("java",pid=163,fd=9))           
+tcp   LISTEN 0      4096             [::]:5000          [::]:*    users:(("docker-proxy",pid=833,fd=7))   
+--- Failed Systemd Units ---
+  UNIT                 LOAD   ACTIVE SUB    DESCRIPTION
+● server-audit.service loaded failed failed Linux Server Health Audit Service
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+1 loaded units listed.
+
